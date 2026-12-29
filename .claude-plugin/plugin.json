@@ -1,0 +1,6 @@
+{
+  "name": "expenses-tracker",
+  "description": "Categorize expense notes or CSVs, total them by category with percentages, and keep a running spending history.",
+  "version": "0.1.0",
+  "author": { "name": "likhitaa16" }
+}

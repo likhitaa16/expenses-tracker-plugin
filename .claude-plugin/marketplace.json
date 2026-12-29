@@ -1,0 +1,11 @@
+{
+  "name": "likhitaa16-plugins",
+  "owner": { "name": "likhitaa16" },
+  "plugins": [
+    {
+      "name": "expenses-tracker",
+      "source": "./",
+      "description": "Categorize expense notes or CSVs, total them by category with percentages, and keep a running spending history."
+    }
+  ]
+}
